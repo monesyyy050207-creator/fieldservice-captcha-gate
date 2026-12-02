@@ -57,3 +57,8 @@ The snippet above stays copy-paste simple. Before you ship, a few **required** s
 
 **Fieldservice Captcha Gate: CAPTCHA**
 - **Fieldservice Captcha Gate:** Verify tokens **server-side** only (`POST /v1/captcha/verify`); configure your widget/site key and a sensible score threshold.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `python3` and the key. `src/fieldservice_gate/infrai_client.py` wraps `captcha.verify` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a field service signup gate example that is the entire dependency story.
